@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Road Cycling Hobby — Single‑Page Preview</title>
+<style>
+  :root{
+    --bg:#0b132b;
+    --ink:#1c2541;
+    --ink-2:#3a506b;
+    --accent:#5bc0be;
+    --accent-2:#6fffe9;
+    --paper:#f7f9fb;
+  }
+  html,body{margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Helvetica,Arial,sans-serif;
+       color:#19212a;background:var(--paper); line-height:1.55}
+  /* Header */
+  header{
+    background: linear-gradient(135deg,var(--bg),var(--ink));
+    color:white; padding:48px 20px 36px; text-align:center;
+    border-bottom:4px solid var(--accent);
+  }
+  header h1{margin:0;font-weight:800;letter-spacing:.3px}
+  header p{opacity:.9;max-width:900px;margin:10px auto 0}
+  /* Nav as tabs */
+  .tabs{
+    display:flex; flex-wrap:wrap; gap:8px; justify-content:center;
+    background:#111a33; padding:10px 14px; border-bottom:1px solid rgba(255,255,255,.08)
+  }
+  .tabs a{
+    color:white; text-decoration:none; padding:10px 14px; border-radius:10px;
+    border:1px solid rgba(255,255,255,.12); font-weight:600; letter-spacing:.2px;
+    transition:.2s ease; background:transparent
+  }
+  .tabs a:hover{background:rgba(255,255,255,.08)}
+  .tabs a:focus{outline:3px solid var(--accent-2); outline-offset:2px}
+  /* Sections */
+  main{max-width:1100px;margin:0 auto;padding:28px 18px 64px}
+  section{display:none; background:white; border:1px solid #e7eef5; border-radius:16px;
+          padding:28px; box-shadow:0 4px 22px rgba(16,24,40,.06);}
+  section:target{display:block}
+  #home{display:block}
+  section h2{margin-top:0;color:var(--ink);font-size:1.8rem}
+  .lead{font-size:1.15rem}
+  .pill{display:inline-block;background:var(--accent);color:#072c2b;padding:4px 10px;
+        border-radius:999px;font-weight:700;letter-spacing:.2px;font-size:.8rem}
+  /* Cards */
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+  .card{border:1px solid #e8edf3;border-radius:14px;padding:16px;background:#fbfdff}
+  .card h3{margin:6px 0 8px;color:var(--ink-2)}
+  /* Inline SVG banner */
+  .banner{width:100%;height:140px;background:linear-gradient(90deg,var(--accent) 0%, var(--accent-2) 100%);
+          border-radius:12px;margin:12px 0 18px;position:relative;overflow:hidden}
+  .banner svg{position:absolute; right:-40px; top:-10px; opacity:.25}
+  footer{margin:34px 0 0; text-align:center; color:#6b7785; font-size:.95rem}
+  .toplink{display:inline-block;margin-top:8px; color:var(--ink-2); text-decoration:none; font-weight:700}
+  .toplink:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <h1>Road Cycling</h1>
+  <p class="lead"><strong>Feel the Freedom of the Open Road.</strong> A clean, tab‑style single‑page preview of your course website with rewritten summaries from your slide deck.</p>
+</header>
+
+<nav class="tabs" aria-label="Primary">
+  <a href="#home">Home</a>
+  <a href="#about">About Road Cycling</a>
+  <a href="#start">How to Start Your Journey</a>
+  <a href="#group">Join a Cycling Group</a>
+  <a href="#culture">Cycling Culture</a>
+</nav>
+
+<main>
+
+  <!-- HOME -->
+  <section id="home">
+    <span class="pill">Home</span>
+    <h2>Feel the Freedom of the Open Road.</h2>
+    <div class="banner" role="img" aria-label="Abstract cycling banner">
+      <svg width="260" height="180" viewBox="0 0 220 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="70" cy="120" r="40" stroke="#001219" stroke-width="8"/>
+        <circle cx="160" cy="120" r="40" stroke="#001219" stroke-width="8"/>
+        <path d="M70 120 L110 60 L150 120" stroke="#001219" stroke-width="8" fill="none"/>
+        <circle cx="110" cy="60" r="8" fill="#001219"/>
+      </svg>
+    </div>
+    <p class="lead">Road cycling blends fitness, exploration, and flow. Use this site to learn core concepts, start your journey, find a community, and appreciate the culture that keeps riders coming back.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Why ride?</h3>
+        <p>Low‑impact cardio, mental clarity, and a satisfying sense of progress — mile after mile.</p>
+      </div>
+      <div class="card">
+        <h3>What you’ll learn</h3>
+        <p>Endurance & cadence basics, bike fit fundamentals, fueling, safety, etiquette, and more.</p>
+      </div>
+      <div class="card">
+        <h3>How to use this page</h3>
+        <p>Click the tabs above to switch sections. This single file previews a 5‑page site without JavaScript.</p>
+      </div>
+    </div>
+    <footer><a class="toplink" href="#top" aria-label="Back to top">↑ Back to top</a></footer>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <span class="pill">About</span>
+    <h2>About Road Cycling</h2>
+    <p class="lead"><strong>What is cycling?</strong> Riding lightweight bikes on paved roads for recreation, transport, or sport. It’s accessible, adaptable, and great for lifelong health.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Endurance & Cadence</h3>
+        <p>Build distance gradually and pedal smoothly at ~80–100 RPM. Spinning (not mashing) improves efficiency and delays fatigue, especially on hills and long rides.</p>
+      </div>
+      <div class="card">
+        <h3>Bike Fit</h3>
+        <p>Set saddle height for a slight knee bend at the bottom of the stroke; adjust reach/bar height to avoid wrist, back, and neck strain. A good fit boosts comfort and power.</p>
+      </div>
+      <div class="card">
+        <h3>Nutrition & Hydration</h3>
+        <p>Arrive fueled, sip regularly, and refuel after. For >60‑min rides, add carbs/electrolytes. Post‑ride, combine protein + carbs for recovery.</p>
+      </div>
+      <div class="card">
+        <h3>Safety & Etiquette</h3>
+        <p>Helmet, lights, visibility. Obey traffic laws, signal predictably, and communicate hazards. Be courteous to drivers, pedestrians, and fellow cyclists.</p>
+      </div>
+    </div>
+    <footer><a class="toplink" href="#top">↑ Back to top</a></footer>
+  </section>
+
+  <!-- START -->
+  <section id="start">
+    <span class="pill">Start</span>
+    <h2>How to Start Your Journey</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Pick a bike & gear</h3>
+        <p>Begin with a reliable, well‑sized road bike, a certified helmet, bottle/cage, and padded shorts. Add front/rear lights for low‑light rides.</p>
+      </div>
+      <div class="card">
+        <h3>Fit first</h3>
+        <p>Dial in saddle height/fore‑aft and reach. A basic fit (shop or guide) prevents pain and accelerates progress.</p>
+      </div>
+      <div class="card">
+        <h3>Build gradually</h3>
+        <p>Start with short, flat routes. Add distance or gentle hills weekly. Consistency beats intensity for early gains.</p>
+      </div>
+      <div class="card">
+        <h3>Road ready</h3>
+        <p>Learn hand signals, practice smooth braking/gear changes, and ride predictably. Know how to fix a flat and check tire pressure.</p>
+      </div>
+    </div>
+    <footer><a class="toplink" href="#top">↑ Back to top</a></footer>
+  </section>
+
+  <!-- GROUP -->
+  <section id="group">
+    <span class="pill">Community</span>
+    <h2>Join a Cycling Group</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Motivation & accountability</h3>
+        <p>Regular meetups make training stick — friendly pushes and shared miles build fitness fast.</p>
+      </div>
+      <div class="card">
+        <h3>Learn by riding</h3>
+        <p>Pick up drafting, cornering, climbing tips, and route knowledge from experienced riders.</p>
+      </div>
+      <div class="card">
+        <h3>No‑drop options</h3>
+        <p>Beginner‑friendly rides keep the group together. Check local shops, clubs, or apps (e.g., Meetup, Strava clubs).</p>
+      </div>
+      <div class="card">
+        <h3>Ride etiquette</h3>
+        <p>Be predictable, don’t overlap wheels, call out hazards, and communicate stops/turns.</p>
+      </div>
+    </div>
+    <footer><a class="toplink" href="#top">↑ Back to top</a></footer>
+  </section>
+
+  <!-- CULTURE -->
+  <section id="culture">
+    <span class="pill">Culture</span>
+    <h2>Cycling Culture</h2>
+    <p class="lead">More than sport — a shared language, café stops, charity rides, tech tinkering, and an inclusive community that welcomes every pace.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Social norms</h3>
+        <p>Signal clearly, share space respectfully, and celebrate rides together — from coffee pauses to post‑ride debriefs.</p>
+      </div>
+      <div class="card">
+        <h3>Values</h3>
+        <p>Health, sustainability, and curiosity. Exploring new roads builds confidence and connection.</p>
+      </div>
+      <div class="card">
+        <h3>Infrastructure</h3>
+        <p>Bike lanes, paths, and group rides make participation safer and more accessible for newcomers.</p>
+      </div>
+      <div class="card">
+        <h3>Inclusivity</h3>
+        <p>All backgrounds and goals belong — commuters, weekend riders, and racers share the same road.</p>
+      </div>
+    </div>
+    <footer><a class="toplink" href="#top">↑ Back to top</a></footer>
+  </section>
+
+</main>
+
+</body>
+</html>
